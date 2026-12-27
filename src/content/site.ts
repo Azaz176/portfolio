@@ -16,7 +16,7 @@ export const profile = {
   // Optional. Leave "" to hide. Put a photo at public/photo.jpg and set photo: "/photo.jpg".
   photo: "",
   linkedin: "",
-  github: "",
+  github: "https://github.com/Azaz176",
   // Public URL of this site (used for link previews, sitemap and canonical URLs).
   // On Vercel it falls back to the production domain automatically.
   siteUrl:
@@ -159,7 +159,7 @@ export const projects: Project[] = [
       "The phone line (the demo uses your browser mic), SMS, staff transfer and the 14-day dashboard history. The businesses are fictional.",
     useCases: ["After-hours call answering", "Appointment booking", "FAQ deflection", "Emergency triage"],
     stack: ["Real-time voice AI", "Claude", "AWS Bedrock"],
-    links: { demo: "", video: "", code: "" },
+    links: { demo: "https://frontdesk-ai-sc1g.onrender.com", video: "", code: "https://github.com/Azaz176/FrontDesk-AI" },
     visual: "call",
   },
   {
@@ -192,7 +192,7 @@ export const projects: Project[] = [
     simulated: "Listings, calendar and buyers are sample data. Production would connect to your CRM, calendar and SMS provider.",
     useCases: ["Real estate", "Mortgage & insurance", "Solar & home improvement", "Any speed-to-lead team"],
     stack: ["Claude", "AWS Bedrock"],
-    links: { demo: "", video: "", code: "" },
+    links: { demo: "https://lead-response-agent-vkyz.onrender.com", video: "", code: "https://github.com/Azaz176/lead-response-agent" },
     visual: "lead",
   },
   {
@@ -224,7 +224,7 @@ export const projects: Project[] = [
     simulated: "The CRM, customers and orders are sandbox data.",
     useCases: ["Refunds & credits", "Approval-gated customer email", "Document analysis", "Research briefs"],
     stack: ["Claude", "AWS Bedrock"],
-    links: { demo: "", video: "", code: "" },
+    links: { demo: "https://nexus-ai-self-six.vercel.app/agents/ops-agent", video: "", code: "https://github.com/Azaz176/nexus-ai" },
     visual: "approval",
   },
 ];
