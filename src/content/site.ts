@@ -15,7 +15,7 @@ export const profile = {
   bookingUrl: "",
   // Optional. Leave "" to hide. Put a photo at public/photo.jpg and set photo: "/photo.jpg".
   photo: "",
-  linkedin: "",
+  linkedin: "https://www.linkedin.com/in/azaz-ali-8541a5241/",
   github: "https://github.com/Azaz176",
   // Public URL of this site (used for link previews, sitemap and canonical URLs).
   // On Vercel it falls back to the production domain automatically.
