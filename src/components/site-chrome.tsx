@@ -124,7 +124,7 @@ export function Footer() {
       </div>
       <div className="border-t border-white/[0.06]">
         <div className="mx-auto flex max-w-6xl flex-col gap-2 px-5 py-6 text-xs text-subtle sm:flex-row sm:justify-between">
-          <p>© {profile.name}</p>
+          <p>© 2026 {profile.name}</p>
           <p>Demos use fictional businesses and sample data. Results come from testing, not client deployments.</p>
         </div>
       </div>

@@ -125,7 +125,6 @@ export function ProjectCard({ project, index }: { project: Project; index: numbe
           <p className="mt-5 text-sm leading-relaxed text-muted">{project.simulated}</p>
         </section>
       </div>
-      <p className="mt-6 text-xs text-subtle">Technology: {project.stack.join(" · ")}</p>
     </article>
   );
 }
