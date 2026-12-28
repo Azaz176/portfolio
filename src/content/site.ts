@@ -14,7 +14,7 @@ export const profile = {
   // Optional. Paste a Calendly / Cal.com link to turn the main button into "Book a call".
   bookingUrl: "https://cal.com/azaz-kufwts/20-minute-intro-call",
   // Optional. Leave "" to hide. Put a photo at public/photo.jpg and set photo: "/photo.jpg".
-  photo: "",
+  photo: "/photo.jpg",
   linkedin: "https://www.linkedin.com/in/azaz-ali-8541a5241/",
   github: "https://github.com/Azaz176",
   // Public URL of this site (used for link previews, sitemap and canonical URLs).
