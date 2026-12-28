@@ -12,7 +12,7 @@ export const profile = {
   role: "AI Agent Engineer",
   email: "aliazaz7296@gmail.com",
   // Optional. Paste a Calendly / Cal.com link to turn the main button into "Book a call".
-  bookingUrl: "",
+  bookingUrl: "https://cal.com/azaz-kufwts/20-minute-intro-call",
   // Optional. Leave "" to hide. Put a photo at public/photo.jpg and set photo: "/photo.jpg".
   photo: "",
   linkedin: "https://www.linkedin.com/in/azaz-ali-8541a5241/",
